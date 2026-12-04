@@ -1,0 +1,85 @@
+
+
+
+<html>
+<head>
+    <title>Enhanced Student Registration Portal</title>
+</head>
+<body bgcolor="lightyellow">
+
+    <h2>Enhanced Student Registration Form</h2>
+    
+    <p>This digital portal streamlines university enrollment by collecting essential demographic and academic data securely online.<br> Registering establishes your official student profile, guarantees your placement in selected academic departments, and grants immediate access to campus facilities.<br> It eliminates manual paperwork, ensures error-free records, and accelerates your onboarding process for the upcoming semester.</p>
+
+    <form>
+        <p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" minlength="3" maxlength="50" required>
+        </p><br>
+
+        
+
+        <p>
+            <label for="phone">Phone Number: </label>
+            <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
+        </p><br>
+
+        <p>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+        </p><br>
+
+        <p>
+            <label for="password">Account Password (Min 8 characters):</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+        </p><br>
+
+        <p>
+            <label for="credits">Desired Credit Hours (12 to 18):</label>
+            <input type="number" id="credits" name="credits" min="12" max="18" required>
+        </p><br>
+
+        <p>
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </p><br>
+
+        <p>
+            <label>Extracurricular Activities:</label>
+            <input type="checkbox" id="sports" name="activities" value="sports">
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="music" name="activities" value="music">
+            <label for="music">Music</label>
+            <input type="checkbox" id="arts" name="activities" value="arts">
+            <label for="arts">Arts</label>
+        </p><br>
+
+        
+
+       
+
+       
+        <p>
+            <label for="address">Permanent Address:</label>
+            <textarea id="address" name="address" rows="4" cols="40" maxlength="200"></textarea>
+        </p><br>
+
+        <p>
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Reset Form">
+        </p><br>
+    </form>
+
+</body>
+</html>
+
+
+
+
+
+

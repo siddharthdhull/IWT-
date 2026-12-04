@@ -1,0 +1,108 @@
+<html >
+<head>
+    
+    <title>CSS Basics Demonstration</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        h2 {
+            color: #2980b9;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+            font-style: italic;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <h1 id="main-title">CSS Basics Webpage</h1>
+
+    
+    <div class="box">
+        <h2>1. Three Ways to Add CSS</h2>
+        <p>CSS is used to style and design HTML webpages. There are three ways to apply it:</p>
+        <ul>
+            <li><strong>External CSS:</strong> Written in a separate <code>style.css</code> file. Best for styling multiple pages at once.</li>
+            <li><strong>Internal CSS:</strong> Written inside a <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> section for a single page.</li>
+            <li><strong>Inline CSS:</strong> Written directly inside an HTML tag using the <code>style=""</code> attribute.</li>
+        </ul>
+    </div>
+
+    
+    <div class="box">
+        <h2>2. CSS Selectors</h2>
+        <p>Selectors tell the browser which HTML elements to style:</p>
+        <ul>
+            <li><strong>Element Selector (<code>body</code>, <code>h2</code>):</strong> Targets all tags with that name.</li>
+            <li><strong>ID Selector (<code>#main-title</code>):</strong> Targets one specific element using a <code>#</code> symbol.</li>
+            <li><strong>Class Selector (<code>.box</code>):</strong> Targets a group of elements using a <code>.</code> symbol.</li>
+            <li><strong>Grouping Selector (<code>h2, p</code>):</strong> Applies the same style to multiple tags together.</li>
+        </ul>
+    </div>
+
+    
+    <div class="box">
+        <h2>3. Units and Colors</h2>
+        <p><strong>Units</strong> control size and spacing:</p>
+        <ul>
+            <li><strong>px (Pixels):</strong> Fixed size (used for the <code>20px</code> page margin).</li>
+            <li><strong>% (Percentage):</strong> Relative to screen width (each box is <code>85%</code> wide).</li>
+            <li><strong>rem:</strong> Relative to root font size (used for <code>1.5rem</code> padding).</li>
+        </ul>
+        <p>
+            <strong>Colors</strong> can be written using <strong>Color Names</strong> (<code>white</code>, <code>red</code>), 
+            <strong>HEX codes</strong> (<code>#f4f6f9</code>), or <strong>RGB values</strong> (<code>rgb(44, 62, 80)</code>).
+        </p>
+    </div>
+
+    
+    <div class="box">
+        <h2>4. Typography &amp; Text Styling</h2>
+        <p>
+            Typography controls how text looks. The body uses <strong>Arial</strong> font with <code>line-height: 1.6</code> for easy reading.
+        </p>
+        <p>
+            Using Internal CSS, we can make text <span class="highlight">Bold, Italic, Underlined, and Red</span> all at once.
+        </p>
+    </div>
+
+    
+    <div class="box" style="border-left-color: green; background-color: #eafaf1;">
+        <h2 style="color: green;">5. Inline CSS Priority</h2>
+        <p style="font-family: 'Courier New', monospace; font-size: 17px;">
+            This box uses <strong>Inline CSS</strong>. Even though External CSS makes all boxes blue and white, 
+            Inline CSS has the highest priority and overrides them to green with a Courier New font.
+        </p>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
