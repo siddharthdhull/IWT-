@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #eee;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            flex: 2;
+            min-width: 250px;
+        }
+
+        .sidebar {
+            background-color: white;
+            padding: 20px;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your Source of Information</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+
+        <main class="news">
+            <h2>Latest News</h2>
+
+            <article>
+                <h3>Technology Updates</h3>
+                <p>New developments in technology
+                are changing the world.</p>
+            </article>
+
+            <article>
+                <h3>Education News</h3>
+                <p>New learning opportunities
+                for students.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Trending</h2>
+            <p>Technology</p>
+            <p>Education</p>
+            <p>Sports</p>
+        </aside>
+
+    </div>
+
+</body>
+</html>

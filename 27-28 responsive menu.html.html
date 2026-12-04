@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .item {
+            background-color: lightyellow;
+            border: 1px solid black;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+        }
+
+        .item h2 {
+            color: brown;
+        }
+
+        @media (max-width: 600px) {
+            .item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <h2>Pizza</h2>
+            <p>Price: ₹199</p>
+        </div>
+
+        <div class="item">
+            <h2>Burger</h2>
+            <p>Price: ₹99</p>
+        </div>
+
+        <div class="item">
+            <h2>Pasta</h2>
+            <p>Price: ₹149</p>
+        </div>
+
+        <div class="item">
+            <h2>Sandwich</h2>
+            <p>Price: ₹79</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
